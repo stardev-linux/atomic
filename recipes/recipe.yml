@@ -31,6 +31,7 @@ modules:
         # "firefox" is the main package, "firefox-langpacks" is a dependency
         - firefox
         - firefox-langpacks # also remove firefox dependency (not required for all packages, this is a special case)
+        - lutris
 
   - type: default-flatpaks
     configurations:
@@ -38,8 +39,42 @@ modules:
         scope: system
         # If no repo information is specified, Flathub will be used by default
         install: # system flatpaks we want all users to have and not remove
-          - org.mozilla.firefox
           - org.gnome.Loupe
+          - com.spotify.Client
+          - com.usebottles.bottles
+          - io.github.peazip.PeaZip
+          - org.prismlauncher.PrismLauncher
+          - org.onlyoffice.desktopeditors
+          - com.heroicgameslauncher.hgl
+          - it.mijorus.gearlever
+          - com.obsproject.Studio
+          - org.vinegarhq.Sober
+          - org.upscayl.Upscayl
+          - org.fedoraproject.MediaWriter
+          - com.github.ztefn.haguichi
+          - com.authormore.penpotdesktop
+          - io.gitlab.adhami3310.Converter
+          - com.rustdesk.RustDesk
+          - com.rtosta.zapzap
+          - io.github.nate_xyz.Paleta
+          - org.blender.Blender
+          - org.telegram.desktop
+          - com.modrinth.ModrinthApp
+          - com.vscodium.codium
+          - nl.hjdskes.gcolor3
+          - io.github.milkshiift.GoofCord
+          
       - scope: user # Also add Flathub user repo, but no user packages
+
+  - type: fonts
+    fonts:
+      google-fonts:
+        - Roboto
+        - Open Sans
+        - Inter
+        - Montserrat
+        - Jost
+        - Cause
+        - Geom
 
   - type: signing # this sets up the proper policy & signing files for signed images to work fully
